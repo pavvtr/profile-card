@@ -1,0 +1,136 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-family: 'Segoe UI', Arial, sans-serif;
+  background-color: #1e1e2f;
+}
+
+.card {
+  background-color: #2a2a40;
+  color: #f1f1f1;
+  width: 340px;
+  padding: 30px 25px;
+  border-radius: 16px;
+  text-align: center;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.4);
+}
+
+/* Avatar + status dot */
+.avatar-wrap {
+  position: relative;
+  width: 110px;
+  height: 110px;
+  margin: 0 auto 15px auto;
+}
+
+.avatar {
+  width: 110px;
+  height: 110px;
+  border-radius: 50%;
+  object-fit: cover;
+  border: 3px solid #7c5cff;
+}
+
+.status-dot {
+  position: absolute;
+  bottom: 5px;
+  right: 5px;
+  width: 18px;
+  height: 18px;
+  background-color: #3ddc84;
+  border: 3px solid #2a2a40;
+  border-radius: 50%;
+}
+
+.name {
+  font-size: 22px;
+  font-weight: 700;
+  letter-spacing: 0.5px;
+}
+
+.title {
+  font-size: 14px;
+  color: #b9b9d1;
+  margin-top: 4px;
+  margin-bottom: 12px;
+}
+
+.bio {
+  font-size: 13px;
+  color: #cfcfe3;
+  line-height: 1.5;
+  margin-bottom: 18px;
+}
+
+/* Skill badges */
+.skills {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 8px;
+  margin-bottom: 20px;
+}
+
+.badge {
+  background-color: #3a3a55;
+  color: #d8d8ff;
+  padding: 6px 14px;
+  border-radius: 20px;
+  font-size: 12px;
+  font-weight: 600;
+  transition: transform 0.2s ease, background-color 0.2s ease;
+}
+
+.badge:hover {
+  background-color: #7c5cff;
+  color: #ffffff;
+  transform: translateY(-3px);
+}
+
+/* Buttons */
+.buttons {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.btn {
+  display: inline-block;
+  text-decoration: none;
+  padding: 10px 0;
+  border-radius: 8px;
+  font-size: 14px;
+  font-weight: 600;
+  transition: transform 0.2s ease, background-color 0.2s ease, box-shadow 0.2s ease;
+}
+
+.btn-primary {
+  background-color: #7c5cff;
+  color: #ffffff;
+}
+
+.btn-primary:hover {
+  background-color: #6647e0;
+  transform: translateY(-3px);
+  box-shadow: 0 6px 14px rgba(124, 92, 255, 0.4);
+}
+
+.btn-outline {
+  background-color: transparent;
+  color: #d8d8ff;
+  border: 1px solid #55557a;
+}
+
+.btn-outline:hover {
+  border-color: #7c5cff;
+  color: #ffffff;
+  transform: translateY(-3px);
+}
